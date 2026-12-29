@@ -1,0 +1,30 @@
+# Build outputs
+build/
+out/
+logs/
+test_switch/
+
+# Gradle cache
+.gradle/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Ghidra user/project files (not needed in repo)
+*.rep
+*.gpr
+*.gpl
+
+# Ghidra generated language files
+Ghidra/Processors/**/data/languages/*.sla
+
+# Build-generated xml
+Ghidra/Processors/**/data/build.xml
+
+# Dependency cache
+dependencies/
